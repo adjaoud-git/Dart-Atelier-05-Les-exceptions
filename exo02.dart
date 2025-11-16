@@ -7,9 +7,11 @@ void main() {
     String input = stdin.readLineSync()!;
     int age = int.parse(input);
 
-    print("Votre age : $age");
+    print("Votre âge est : $age");
   } on FormatException {
-
-    print("Format invalide");
+    print("Format invalide ");
+  } finally {
+    // Étape 4 : exécuté dans tous les cas
+    print("Fin ");
   }
 }
