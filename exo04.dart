@@ -18,7 +18,6 @@ void main() {
     verifierMotdepasse(mp);
     print("Mot de passe valide.");
   } catch (e) {
-    // Étape 3 : gérer l’exception personnalisée
     print("Erreur  : $e");
   }
 }

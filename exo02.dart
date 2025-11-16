@@ -11,7 +11,6 @@ void main() {
   } on FormatException {
     print("Format invalide ");
   } finally {
-    // Étape 4 : exécuté dans tous les cas
     print("Fin ");
   }
 }

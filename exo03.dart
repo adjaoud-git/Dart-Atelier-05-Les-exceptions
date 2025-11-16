@@ -11,7 +11,6 @@ void main() {
     verifierMotdepasse(motdepasse);
     print("Mot de passe valide.");
   } catch (e) {
-    // Étape 2 : gérer l’erreur
     print("Erreur : $e");
   }
 }
